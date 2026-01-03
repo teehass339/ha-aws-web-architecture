@@ -1,0 +1,9 @@
+#Terraform files
+*.tfstate
+*.tfstate.*
+crash.log
+*_override.tf
+*_override.tf.json
+.terraform.lock.hcl
+.terraform/
+.DS_Store
